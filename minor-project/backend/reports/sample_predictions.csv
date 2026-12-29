@@ -1,0 +1,11 @@
+location,total_sqft,bhk,bath,actual_price,predicted_price,lower_bound,upper_bound,abs_error,verdict
+Old Madras Road,1171.0,2,2,73.0,29.01,0.0,73.57,43.99,Within range
+Basaveshwara Nagar,1200.0,2,2,70.0,120.15,64.03,164.71,50.15,Within range
+Raja Rajeshwari Nagar 5th Stage,1060.0,2,2,52.0,84.34,28.22,128.89,32.34,Low confidence (no verdict)
+Jalahalli,1400.0,3,3,77.0,117.8,61.68,162.35,40.8,Within range
+Doddakammanahalli,1550.0,3,2,60.0,109.05,52.93,153.61,49.05,Low confidence (no verdict)
+Yelahanka,602.0,1,1,33.0,-31.65,0.0,12.91,64.65,Above range
+Hennur Road,1445.0,3,2,83.0,75.59,19.47,120.14,7.41,Within range
+Raja Rajeshwari Nagar,1100.0,2,2,50.0,34.43,0.0,78.99,15.57,Within range
+Kammanahalli,1200.0,2,2,80.0,91.02,34.9,135.57,11.02,Low confidence (no verdict)
+Whitefield,3450.0,3,4,208.0,255.06,198.94,299.61,47.06,Within range

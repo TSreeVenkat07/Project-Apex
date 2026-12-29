@@ -1,0 +1,1 @@
+"""FairGhar FastAPI application package."""
